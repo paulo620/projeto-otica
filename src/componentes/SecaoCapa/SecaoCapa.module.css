@@ -1,0 +1,19 @@
+.secaoCapa {
+    background-image: url('/capa.png');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    height: 90vh;
+    
+}
+.conteudoCapa {
+    width: 250px;
+    text-align:left;
+    line-height: 1.5;
+}
+.fundoCapa {
+    width: 70%;  
+}

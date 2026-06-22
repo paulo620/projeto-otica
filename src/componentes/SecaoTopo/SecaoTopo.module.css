@@ -1,0 +1,26 @@
+.secaoTopo {
+  width: 100%;
+  display: flex;
+  padding: 20px;
+  background-color: #ffffff;
+}
+.conteudoTopo {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 1024px;
+  margin: 0 auto;
+}
+
+.navegacao {
+  display: flex;
+  gap: 16px;
+
+}
+
+.navegacao a {
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+  font-size: 18px;
+}
